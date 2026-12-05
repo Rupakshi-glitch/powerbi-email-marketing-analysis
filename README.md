@@ -26,7 +26,7 @@ An interactive two-page dashboard was developed to help understand campaign effe
 
 ### Page 1: Email Campaign Performance Overview
 
-![Campaign Overview](Screenshots/campaign-overview.png)
+![Campaign Overview](Screenshotscampaign-overview.png)
 
 This page provides an overview of campaign KPIs, country distribution, device usage, client segments and campaign performance.
 
