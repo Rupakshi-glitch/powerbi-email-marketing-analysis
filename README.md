@@ -59,4 +59,5 @@ Power BI | Power Query | DAX | Data Cleaning | Marketing Analytics | Data Visual
 
 The repository includes the Power BI report and dashboard screenshots.
 
-**Dataset:** Add the original dataset source and attribution here.
+**Dataset:** [Marketing Email Campaign Analysis.xlsx](Marketing%20Email%20Campaign%20Analysis.xlsx)
+
