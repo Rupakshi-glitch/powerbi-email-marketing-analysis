@@ -32,7 +32,7 @@ This page provides an overview of campaign KPIs, country distribution, device us
 
 ### Page 2: Campaign Insights & Analysis
 
-![Campaign Insights](Screenshots/campaign-insights.png)
+![Campaign Insights](Screenshotscampaign-insights.png)
 
 This page analyses conversion rates, open rates, click-through rates and audience engagement.
 
